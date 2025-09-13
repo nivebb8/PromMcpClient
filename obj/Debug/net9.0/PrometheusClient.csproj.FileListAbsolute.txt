@@ -1,0 +1,14 @@
+C:\temp\PrometheusClient\obj\Debug\net9.0\PrometheusClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\temp\PrometheusClient\obj\Debug\net9.0\PrometheusClient.AssemblyInfoInputs.cache
+C:\temp\PrometheusClient\obj\Debug\net9.0\PrometheusClient.AssemblyInfo.cs
+C:\temp\PrometheusClient\obj\Debug\net9.0\PrometheusClient.csproj.CoreCompileInputs.cache
+C:\temp\PrometheusClient\bin\Debug\net9.0\PrometheusClient.exe
+C:\temp\PrometheusClient\bin\Debug\net9.0\PrometheusClient.deps.json
+C:\temp\PrometheusClient\bin\Debug\net9.0\PrometheusClient.runtimeconfig.json
+C:\temp\PrometheusClient\bin\Debug\net9.0\PrometheusClient.dll
+C:\temp\PrometheusClient\bin\Debug\net9.0\PrometheusClient.pdb
+C:\temp\PrometheusClient\obj\Debug\net9.0\PrometheusClient.dll
+C:\temp\PrometheusClient\obj\Debug\net9.0\refint\PrometheusClient.dll
+C:\temp\PrometheusClient\obj\Debug\net9.0\PrometheusClient.pdb
+C:\temp\PrometheusClient\obj\Debug\net9.0\PrometheusClient.genruntimeconfig.cache
+C:\temp\PrometheusClient\obj\Debug\net9.0\ref\PrometheusClient.dll
